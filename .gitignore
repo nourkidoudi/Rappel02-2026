@@ -1,0 +1,19 @@
+# Ignore compiled class files
+*.class
+
+# Ignore jars
+*.jar
+
+# Ignore IDE files
+.vscode/
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore PostgreSQL driver if present
+postgresql-*.jar
